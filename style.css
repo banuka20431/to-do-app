@@ -1,0 +1,158 @@
+* {
+	box-sizing: border-box;
+}
+
+button,
+input {
+	font: inherit;
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+	background: #f5f7fb;
+	color: #1f2937;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 14px;
+	padding: 24px 16px;
+}
+
+#task-input-container,
+#task-list-container {
+	width: min(560px, calc(100% - 0px));
+	background: #ffffff;
+	border: 1px solid #e5e7eb;
+	border-radius: 14px;
+	box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+	padding: 16px;
+}
+
+#task-list-container {
+	min-height: 96px;
+}
+
+#task-input-container {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+#input-label {
+	font-size: 14px;
+	font-weight: 600;
+	color: #475569;
+}
+
+#input {
+	width: 100%;
+	border: 1px solid #cbd5e1;
+	border-radius: 10px;
+	padding: 11px 12px;
+	font-size: 15px;
+	outline: none;
+	background: #ffffff;
+}
+
+#input:focus {
+	border-color: #2563eb;
+	box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+#submit-task-btn {
+	align-self: flex-start;
+	border: none;
+	border-radius: 10px;
+	background: #2563eb;
+	color: #ffffff;
+	padding: 11px 16px;
+	font-size: 14px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background 0.2s ease;
+}
+
+#submit-task-btn:hover {
+	background: #1d4ed8;
+}
+
+#task-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	display: grid;
+	gap: 10px;
+}
+
+#task-list li {
+	padding: 12px 14px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	border: 1px solid #e2e8f0;
+	border-radius: 12px;
+	background: #f8fafc;
+}
+
+#task-list li label {
+	flex: 1;
+	min-width: 0;
+	word-break: break-word;
+	color: #0f172a;
+	line-height: 1.4;
+}
+
+.close-task-btn {
+	border: none;
+	border-radius: 999px;
+	background: #ef4444;
+	color: #ffffff;
+	width: 28px;
+	height: 28px;
+	font-size: 13px;
+	font-weight: 700;
+	line-height: 1;
+	cursor: pointer;
+	transition: background 0.2s ease, transform 0.15s ease;
+	flex: 0 0 auto;
+}
+
+.close-task-btn:hover {
+	background: #dc2626;
+}
+
+.close-task-btn:active {
+	transform: scale(0.95);
+}
+
+.hide {
+	display: none;
+}
+
+.show {
+	display: block;
+}
+
+@media (max-width: 480px) {
+	body {
+		padding: 16px 12px;
+	}
+
+	#task-input-container,
+	#task-list-container {
+		padding: 14px;
+		border-radius: 12px;
+	}
+
+	#submit-task-btn {
+		width: 100%;
+		align-self: stretch;
+	}
+
+	#task-list li {
+		padding: 11px 12px;
+	}
+}
